@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Security Alert</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<canvas id="matrix"></canvas>
+
+<div class="screen">
+  <div class="warning-icon">⚠️</div>
+  <div class="main-title">YOUR MOBILE IS HACKED</div>
+  <div class="sub-title">── CRITICAL SECURITY BREACH ──</div>
+
+  <div class="alert-box">
+    <div class="device-line">📱 Device: <span id="device-name">Detecting...</span></div>
+    <div class="device-line">🌐 IP Address: <span id="ip-addr">Loading...</span></div>
+    <div class="device-line">📍 Location: <span id="location">Detecting...</span></div>
+    <div class="device-line">🔓 Status: <span style="animation:blink 0.5s infinite;display:inline-block">COMPROMISED ██████</span></div>
+    <div class="progress-label">▶ DATA EXTRACTION IN PROGRESS...</div>
+    <div class="progress-track">
+      <div class="progress-fill" id="prog-fill"></div>
+    </div>
+    <div class="log-box" id="log-box"></div>
+  </div>
+
+  <div class="stats-row">
+    <div class="stat-card">
+      <div class="stat-val" id="s1">0</div>
+      <div class="stat-lbl">CONTACTS</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val" id="s2">0 MB</div>
+      <div class="stat-lbl">PHOTOS</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val" id="s3">0</div>
+      <div class="stat-lbl">MESSAGES</div>
+    </div>
+  </div>
+
+  <div id="countdown-num">10</div>
+
+  <div id="recovery-section">
+    <button class="recover-btn" onclick="startRecovery()">
+      <span>🛡️ RECOVER YOUR DATA NOW</span>
+    </button>
+    <div class="timer-text">⚡ ACT FAST — DATA BEING SENT TO SERVER</div>
+  </div>
+</div>
+
+<div id="done-screen">
+  <div class="done-icon">✅</div>
+  <div class="done-title">DATA RECOVERED!</div>
+  <div class="done-sub">── SYSTEM SECURED ──</div>
+  <div class="done-stats">
+    <div class="done-stat">
+      <div class="val" id="r1">0</div>
+      <div class="lbl">CONTACTS</div>
+    </div>
+    <div class="done-stat">
+      <div class="val" id="r2">0 MB</div>
+      <div class="lbl">PHOTOS</div>
+    </div>
+    <div class="done-stat">
+      <div class="val" id="r3">0</div>
+      <div class="lbl">MESSAGES</div>
+    </div>
+  </div>
+  <div class="prank-note">😄 Yeh sirf ek <span>PRANK / JOKE</span> tha!<br>Aapka phone bilkul safe hai 🔒</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
